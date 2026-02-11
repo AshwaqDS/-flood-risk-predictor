@@ -90,3 +90,11 @@ flood/
 - ✅ Regression-based flood risk estimation
 - ✅ Live web application deployment
 - ✅ Clean and production-ready project structure
+
+---
+
+## 🌐 Live Demo
+
+🔗 Try the deployed application here:  
+https://huggingface.co/spaces/AshwaqDS7/flood-risk-predictor
+
